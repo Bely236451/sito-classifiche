@@ -28,12 +28,12 @@
     },
     {
       "nome": "Merli FN",
-      "pg": 3,
-      "v": 3,
+      "pg": 4,
+      "v": 4,
       "p": 0,
       "s": 0,
-      "gf": 23,
-      "gs": 18,
+      "gf": 28,
+      "gs": 22,
       "logo": "img/merli-fn.webp",
       "rosa": [
         {"nome": "Grotto", "num": 70, "capitano": true},
@@ -48,12 +48,12 @@
     },
     {
       "nome": "B.P. Eagles",
-      "pg": 3,
+      "pg": 4,
       "v": 3,
       "p": 0,
-      "s": 0,
-      "gf": 11,
-      "gs": 4,
+      "s": 1,
+      "gf": 15,
+      "gs": 9,
       "logo": "img/bp-eagles.webp",
       "rosa": [
         {"nome": "Calamia", "num": 17, "capitano": true},
@@ -140,12 +140,12 @@
     {
       "giocatore": "Chri",
       "squadra": "B.P. Eagles",
-      "gol": 3
+      "gol": 4
     },
     {
       "giocatore": "Verrusio",
       "squadra": "Merli FN",
-      "gol": 9
+      "gol": 12
     },
     {
       "giocatore": "Cortazzo",
@@ -155,7 +155,7 @@
     {
       "giocatore": "Belingheri",
       "squadra": "Merli FN",
-      "gol": 10
+      "gol": 11
     },
     {
       "giocatore": "Rossetti",
@@ -165,7 +165,7 @@
     {
       "giocatore": "Capobianco",
       "squadra": "B.P. Eagles",
-      "gol": 4
+      "gol": 6
     },
     {
       "giocatore": "Toma",
@@ -274,8 +274,8 @@
           "casa": "Merli FN",
           "ospite": "B.P. Eagles",
           "data": "2026-11-13",
-          "gc": null,
-          "go": null
+          "gc": 5,
+          "go": 4
         },
         {
           "casa": "Lo§tallones",
