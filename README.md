@@ -28,3 +28,14 @@ In `data.json`, dentro ogni squadra, il campo `rosa` è l'elenco dei giocatori. 
 - **Promemoria calendario:** genera un file .ics (evento di giornata intera, orario da confermare).
 - **App installabile:** `manifest.webmanifest`, `sw.js` e le icone in `img/`. Serve l'indirizzo https (Netlify/Vercel lo danno). Dopo aver cambiato file, se non vedi le novità ricarica la pagina due volte.
 - **Social:** i link sono in fondo a `index.html`, nel blocco `soc`.
+
+## Tema natalizio
+File `xmas.css` e `xmas.js`. Si attiva da solo dal 15 novembre al 10 gennaio e poi il sito torna viola, senza fare nulla. Non c'è un interruttore: finché dura il periodo il tema resta acceso per tutti. Per toglierlo del tutto cancella le righe `xmas` in `index.html`. Il conto alla rovescia e la "Pausa natalizia" nel calendario si calcolano da soli dalle date in `data.json`.
+
+### Novità natalizie (musica, slitta, avvento)
+- **Musica:** `xmusic.js` genera da sola un jazz natalizio (swing sul brano di pubblico dominio "Jingle Bells"), senza file audio e senza diritti da pagare. Parte solo se l'utente tocca il bottone 🎷 in basso a sinistra (i browser vietano l'audio automatico). Su iPhone non si sente se l'interruttore del silenzioso è attivo.
+- **Calendario dell'Avvento:** scheda "🎁 Avvento" con 24 caselle che si aprono il giorno giusto. Le curiosità sono calcolate da `data.json`, quindi si aggiornano da sole. Per provarlo apri il sito con `?day=24` in fondo all'indirizzo (esempio: `.../index.html?day=24`).
+- **Scena:** cielo stellato, colline, slitta di Babbo Natale che passa ogni tanto, palline che dondolano.
+
+### Musica da YouTube
+`xmusic.js` incorpora il lettore YouTube (versione youtube-nocookie) senza mostrarlo. Per cambiare brano modifica `YT_ID` nella sezione "Musica vera da YouTube" di `xmusic.js`, incollando l'ID del video (la parte dopo `v=` o dopo `youtu.be/`). Il video deve consentire l'incorporamento. All'apertura il sito prova a far partire la musica con l'audio. Se il browser lo vieta (succede quasi sempre) il brano parte muto e l'audio si attiva al primo tocco, clic o tasto sulla pagina. Il bottone 🎷 in basso a sinistra mette in pausa o riavvia. Se il video non parte, il sito usa da solo il jazz generato dal browser.
