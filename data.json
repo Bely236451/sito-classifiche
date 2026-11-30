@@ -1,6 +1,6 @@
 {
   "stagione": "2026/2027",
-  "giornata": 4,
+  "giornata": 5,
   "squadre": [
     {
       "nome": "Lo§tallones",
@@ -48,12 +48,12 @@
     },
     {
       "nome": "B.P. Eagles",
-      "pg": 4,
+      "pg": 5,
       "v": 3,
       "p": 0,
-      "s": 1,
-      "gf": 15,
-      "gs": 9,
+      "s": 2,
+      "gf": 18,
+      "gs": 13,
       "logo": "img/bp-eagles.webp",
       "rosa": [
         {"nome": "Calamia", "num": 17, "capitano": true},
@@ -71,12 +71,12 @@
     },
     {
       "nome": "Sobri & Sinceri",
-      "pg": 4,
-      "v": 2,
+      "pg": 5,
+      "v": 3,
       "p": 0,
       "s": 2,
-      "gf": 35,
-      "gs": 25,
+      "gf": 44,
+      "gs": 26,
       "logo": "img/sobri-sinceri.webp",
       "rosa": [
         {"nome": "Iannone", "num": 27, "capitano": true},
@@ -94,12 +94,12 @@
     },
     {
       "nome": "Titani",
-      "pg": 4,
-      "v": 1,
+      "pg": 5,
+      "v": 2,
       "p": 0,
       "s": 3,
-      "gf": 23,
-      "gs": 34,
+      "gf": 27,
+      "gs": 37,
       "logo": "img/titani.webp",
       "rosa": [
         {"nome": "Toma", "num": 9, "capitano": true},
@@ -116,12 +116,12 @@
     },
     {
       "nome": "Jägermaister",
-      "pg": 4,
+      "pg": 5,
       "v": 1,
       "p": 0,
-      "s": 3,
-      "gf": 18,
-      "gs": 23,
+      "s": 4,
+      "gf": 19,
+      "gs": 32,
       "logo": "img/jagermaister.webp",
       "rosa": [
         {"nome": "Frisenda", "num": 8, "capitano": true},
@@ -140,7 +140,7 @@
     {
       "giocatore": "Chri",
       "squadra": "B.P. Eagles",
-      "gol": 4
+      "gol": 5
     },
     {
       "giocatore": "Verrusio",
@@ -150,7 +150,7 @@
     {
       "giocatore": "Cortazzo",
       "squadra": "Titani",
-      "gol": 12
+      "gol": 14
     },
     {
       "giocatore": "Belingheri",
@@ -165,22 +165,22 @@
     {
       "giocatore": "Capobianco",
       "squadra": "B.P. Eagles",
-      "gol": 6
+      "gol": 7
     },
     {
-      "giocatore": "Toma",
+      "giocatore": "ripo",
       "squadra": "Titani",
-      "gol": 4
+      "gol": 6
     },
     {
       "giocatore": "Conti",
       "squadra": "Sobri & Sinceri",
-      "gol": 12
+      "gol": 13
     },
     {
       "giocatore": "Spadone",
       "squadra": "Sobri & Sinceri",
-      "gol": 18
+      "gol": 25
     },
     {
       "giocatore": "Detoma",
@@ -299,21 +299,21 @@
         {
           "casa": "B.P. Eagles",
           "ospite": "Titani",
-          "data": "2026-11-27",
-          "gc": null,
-          "go": null
+          "data": "2026-11-28",
+          "gc": 3,
+          "go": 4
         },
         {
           "casa": "Jägermaister",
           "ospite": "Sobri & Sinceri",
           "data": "2026-11-28",
-          "gc": null,
-          "go": null
+          "gc": 1,
+          "go": 8
         },
         {
           "casa": "Merli FN",
           "ospite": "Lo§tallones",
-          "data": "2026-12-11",
+          "data": "2026-12-4",
           "gc": null,
           "go": null
         }
