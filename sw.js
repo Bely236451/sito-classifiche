@@ -1,6 +1,6 @@
 // Service worker: prima la rete (dati sempre aggiornati), la copia salvata solo se sei offline.
-const V = 'cl-v3';
-const CORE = ['./', 'index.html', 'styles.css', 'script.js', 'xmas.css', 'xmas.js', 'xmusic.js', 'data.json', 'manifest.webmanifest',
+const V = 'cl-v4';
+const CORE = ['./', 'index.html', 'styles.css', 'script.js', 'xmas.css', 'xmas.js', 'squadra.js', 'avvento-immagini.js', 'xmusic.js', 'data.json', 'manifest.webmanifest',
   'img/logo-lega.png', 'img/bp-eagles.webp', 'img/jagermaister.webp', 'img/lostallones.webp',
   'img/merli-fn.webp', 'img/sobri-sinceri.webp', 'img/titani.webp'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())));

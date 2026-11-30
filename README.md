@@ -39,3 +39,10 @@ File `xmas.css` e `xmas.js`. Si attiva da solo dal 15 novembre al 10 gennaio e p
 
 ### Musica da YouTube
 `xmusic.js` incorpora il lettore YouTube (versione youtube-nocookie) senza mostrarlo. Per cambiare brano modifica `YT_ID` nella sezione "Musica vera da YouTube" di `xmusic.js`, incollando l'ID del video (la parte dopo `v=` o dopo `youtu.be/`). Il video deve consentire l'incorporamento. All'apertura il sito prova a far partire la musica con l'audio. Se il browser lo vieta (succede quasi sempre) il brano parte muto e l'audio si attiva al primo tocco, clic o tasto sulla pagina. Il bottone 🎷 in basso a sinistra mette in pausa o riavvia. Se il video non parte, il sito usa da solo il jazz generato dal browser.
+
+## Scelta della squadra e gag dei Merli FN
+- **Prima apertura:** il sito chiede "Per chi tifi?". La scelta diventa la squadra del cuore (stella in classifica e calendario) ed è ricordata sul telefono. Si può saltare o cambiare dopo dalla scheda squadra. Testi e impostazioni sono in cima a `squadra.js`.
+- **Merli FN:** chi sceglie i Merli FN deve inserire una parola d'ordine (3 tentativi, nessun messaggio d'errore, maiuscole e minuscole sono uguali). Se non la indovina resta un tifoso normale. Chi la indovina vede la versione gag dell'Avvento finché ha i Merli FN come squadra del cuore.
+- **Immagini dell'Avvento:** apri `avvento-immagini.js`: una riga per giorno (da 1 a 24) con il nome dell'immagine e una didascalia facoltativa. Metti le foto in `img/avvento/`. Ora ci sono segnaposto numerati.
+- **Cambiare la password:** apri il sito, premi F12, scheda Console, scrivi `CL.hash('nuovaparola')` e premi Invio. Copia il numero che compare e incollalo al posto del numero di `PASSWORD_HASH` in `squadra.js`.
+- **Prova:** tocca un dispositivo "pulito" (o cancella i dati del sito) e usa `?day=24` in fondo all'indirizzo per avere tutte le caselle aperte.

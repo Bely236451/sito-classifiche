@@ -167,9 +167,13 @@
         return `<button class="door c${i % 3} ${o ? 'op' : ''} ${open(n) ? '' : 'lk'}" data-n="${n}" aria-label="Casella ${n}"><span class="n">${n}</span><span class="g">${o ? F[i][0] : open(n) ? '' : '🔒'}</span></button>`; }).join('');
       pn.addEventListener('click', e => { const b = e.target.closest('.door'); if (!b) return; const n = +b.dataset.n;
         if (!open(n)) { toast(`Si apre il ${n} dicembre 🎄`); b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake'); return; }
-        const f = F[n - 1] || ['🎁', 'Sorpresa', 'Buone Feste dalla Campetto League!'];
+        const G = window.CL && window.CL.gag() && window.AVVENTO_GAG && window.AVVENTO_GAG[n], f = G ? ['🎁'] : (F[n - 1] || ['🎁', 'Sorpresa', 'Buone Feste dalla Campetto League!']);
         let dg = $('#xdoor'); if (!dg) { dg = document.createElement('dialog'); dg.id = 'xdoor'; document.body.append(dg); }
-        dg.innerHTML = `<div class="xem">${f[0]}</div><small>Giorno ${n}</small><h2 class="display">${E(f[1])}</h2><p>${E(f[2])}</p><button class="close">Chiudi</button>`; dg.showModal();
+        dg.className = G ? 'gag' : '';
+        dg.innerHTML = G ? `<small>Giorno ${n}</small><img class="xgimg" src="${E(G.immagine)}" alt="Casella ${n}">${G.testo ? `<p>${E(G.testo)}</p>` : ''}<button class="close">Chiudi</button>`
+          : `<div class="xem">${f[0]}</div><small>Giorno ${n}</small><h2 class="display">${E(f[1])}</h2><p>${E(f[2])}</p><button class="close">Chiudi</button>`;
+        dg.querySelector('.xgimg')?.addEventListener('error', e => e.target.replaceWith(Object.assign(document.createElement('div'), { className: 'xph', textContent: '🎁 ' + n })));
+        dg.showModal();
         if (!seen.includes(n)) { seen.push(n); store.set('cl-adv', JSON.stringify(seen)); b.classList.add('op'); b.querySelector('.g').textContent = f[0]; const r = b.getBoundingClientRect(); snow?.burst(r.left + r.width / 2, r.top + r.height / 2); } }); });
   }
 
