@@ -113,7 +113,7 @@
   const dl = iso => new Intl.DateTimeFormat('it-IT', { weekday: 'long', day: 'numeric', month: 'long' }).format(P(iso));
   const E = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
   function facts(d) {
-    const T = d.squadre.map(s => ({ ...s, pt: s.v * 3 + s.p, dr: (s.gf ?? 0) - (s.gs ?? 0) })), sc = [...d.marcatori].sort((a, b) => b.gol - a.gol || tpos(a.squadra) - tpos(b.squadra)), tpos = n => { const i = teams.findIndex(t => t.nome === n); return i < 0 ? 99 : i; };
+    const T = d.squadre.map(s => ({ ...s, pt: s.v * 3 + s.p, dr: (s.gf ?? 0) - (s.gs ?? 0) })), tpos = n => { const i = teams.findIndex(t => t.nome === n); return i < 0 ? 99 : i; }, sc = [...d.marcatori].sort((a, b) => b.gol - a.gol || tpos(a.squadra) - tpos(b.squadra));
     const all = (d.calendario || []).flatMap(g => g.partite.map(m => ({ ...m, g: g.giornata }))).sort((a, b) => a.data.localeCompare(b.data));
     const pl = all.filter(m => m.gc != null && m.go != null), nx = all.find(m => m.gc == null), R = T.flatMap(t => (t.rosa || []).map(p => ({ ...p, t: t.nome })));
     const top = (f, mx = 1) => { const v = Math[mx ? 'max' : 'min'](...T.map(f)); return T.filter(t => f(t) === v); }, nm = a => a.map(t => t.nome).join(' e ');
