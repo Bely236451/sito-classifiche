@@ -4,12 +4,12 @@
   "squadre": [
     {
       "nome": "Lo§tallones",
-      "pg": 4,
-      "v": 1,
+      "pg": 5,
+      "v": 2,
       "p": 0,
       "s": 3,
-      "gf": 23,
-      "gs": 29,
+      "gf": 30,
+      "gs": 34,
       "logo": "img/lostallones.webp",
       "rosa": [
         {"nome": "Rogazzo", "num": 21, "capitano": true},
@@ -28,12 +28,12 @@
     },
     {
       "nome": "Merli FN",
-      "pg": 4,
+      "pg": 5,
       "v": 4,
       "p": 0,
-      "s": 0,
-      "gf": 28,
-      "gs": 22,
+      "s": 1,
+      "gf": 33,
+      "gs": 29,
       "logo": "img/merli-fn.webp",
       "rosa": [
         {"nome": "Grotto", "num": 70, "capitano": true},
@@ -138,14 +138,14 @@
   ],
   "marcatori": [
     {
-      "giocatore": "Chri",
-      "squadra": "B.P. Eagles",
-      "gol": 5
+      "giocatore": "Zancanaro",
+      "squadra": "Lo§tallones",
+      "gol": 6
     },
     {
       "giocatore": "Verrusio",
       "squadra": "Merli FN",
-      "gol": 12
+      "gol": 14
     },
     {
       "giocatore": "Cortazzo",
@@ -183,8 +183,8 @@
       "gol": 25
     },
     {
-      "giocatore": "Detoma",
-      "squadra": "Jägermaister",
+      "giocatore": "Grotto",
+      "squadra": "Merli FN",
       "gol": 5
     }
   ],
@@ -314,8 +314,8 @@
           "casa": "Merli FN",
           "ospite": "Lo§tallones",
           "data": "2026-12-4",
-          "gc": null,
-          "go": null
+          "gc": 5,
+          "go": 7
         }
       ]
     },

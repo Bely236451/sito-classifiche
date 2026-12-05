@@ -89,7 +89,9 @@ document.addEventListener('click', e => {
 
 fetch(DATA_URL, { cache: 'no-cache' }).then(r => r.json()).then(d => {
   teams = rankTeams(d.squadre, d.calendario || []);
-  scorers = [...d.marcatori].sort((a, b) => b.gol - a.gol);
+  /* Marcatori: più gol sta sopra; a parità di gol sta sopra chi gioca nella squadra messa meglio in classifica */
+  const posSq = n => { const i = teams.findIndex(t => t.nome === n); return i < 0 ? 99 : i; };
+  scorers = [...d.marcatori].sort((a, b) => b.gol - a.gol || posSq(a.squadra) - posSq(b.squadra));
   renderStats(d); renderTeams(); renderLeagueStats(); renderScorers(); initCal(d);
   $('#agg').textContent = `Aggiornato alla Giornata ${d.giornata}`;
   setTab(['marcatori', 'calendario'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'classifica');

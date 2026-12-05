@@ -46,3 +46,6 @@ File `xmas.css` e `xmas.js`. Si attiva da solo dal 15 novembre al 10 gennaio e p
 - **Immagini dell'Avvento:** apri `avvento-immagini.js`: una riga per giorno (da 1 a 24) con il nome dell'immagine e una didascalia facoltativa. Metti le foto in `img/avvento/`. Ora ci sono segnaposto numerati.
 - **Cambiare la password:** apri il sito, premi F12, scheda Console, scrivi `CL.hash('nuovaparola')` e premi Invio. Copia il numero che compare e incollalo al posto del numero di `PASSWORD_HASH` in `squadra.js`.
 - **Prova:** tocca un dispositivo "pulito" (o cancella i dati del sito) e usa `?day=24` in fondo all'indirizzo per avere tutte le caselle aperte.
+
+## Ordine dei marcatori
+Più gol sta sopra. A parità di gol sta sopra il giocatore della squadra messa meglio in classifica (con gli spareggi della classifica). A parità anche di squadra resta l'ordine in cui li scrivi in `data.json`.
