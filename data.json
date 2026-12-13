@@ -86,7 +86,7 @@
         {"nome": "Galbiati", "num": 9},
         {"nome": "Barbato", "num": 7},
         {"nome": "Conti", "num": 10},
-        {"nome": "Mastroianni", "num": 12},
+        {"nome": "Mastroianni", "num": 12, "portiere":true },
         {"nome": "Spadone", "num": 69},
         {"nome": "Manzoni", "num": 44},
         {"nome": "Morassi", "num": 11}
@@ -308,7 +308,7 @@
           "ospite": "Sobri & Sinceri",
           "data": "2026-11-28",
           "gc": 1,
-          "go": 8
+          "go": 9
         },
         {
           "casa": "Merli FN",
